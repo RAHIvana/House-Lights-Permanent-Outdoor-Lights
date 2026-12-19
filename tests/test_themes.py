@@ -175,9 +175,19 @@ check("every theme is in a listed category", all(c in P.CATEGORIES for v in P.PA
 check("every theme has a face", all(v.get("face") for v in P.PATTERNS.values()))
 by = lambda cat: [k for k, v in P.PATTERNS.items() if cat in v["cats"]]       # noqa: E731
 check("Animated-fast group: 20 or more, all animated", len(by(P.FAST)) >= 20 and all(P.PATTERNS[k].get("animated") for k in by(P.FAST)))
-check("category order: My themes, Animated-fast, Christmas, Thanksgiving, USA, ... Everyday last",
-      P.categories() == [P.MY_GROUP, P.FAST, "Christmas", "Thanksgiving", "USA", "Celebration", "More US holidays",
+check("category order: My themes, Animated-fast, Animated-slow, Christmas, Thanksgiving, USA, ... Everyday last",
+      P.categories() == [P.MY_GROUP, P.FAST, P.SLOW, "Christmas", "Thanksgiving", "USA", "Celebration", "More US holidays",
                          "Halloween", "School spirit", "Diwali", "Hindu festivals", "India", "Everyday"])
+W, RD, GR = (255, 255, 255), (255, 0, 0), (0, 176, 32)
+check("Animated-slow: 6 Christmas themes, all animated", len(by(P.SLOW)) >= 6 and all(
+    P.PATTERNS[k].get("animated") and "Christmas" in P.PATTERNS[k]["cats"] for k in by(P.SLOW)))
+f0, f1, f9 = (P.frame("slow_red_green", 16, {}, t) for t in (0.0, 0.99, 1.0))
+check("slow red & green: 3 white, 1 red, 3 white, 1 green, repeating",
+      f0[:8] == [W, W, W, RD, W, W, W, GR] and f0[8:] == f0[:8])
+check("slow red & green: holds for a second, then steps forward exactly one light",
+      f1 == f0 and f9[1:] == f0[:-1] and f9[0] == f0[-1])
+check("slow themes: speed is a setting (2 lights/s steps 2 at once)",
+      P.frame("slow_red_green", 16, {"speed": 2.0}, 1.0)[2:] == f0[:-2])
 check("Christmas: 8 or more animated", sum(1 for k in by("Christmas") if P.PATTERNS[k].get("animated")) >= 8)
 check("Thanksgiving: 8 or more animated", sum(1 for k in by("Thanksgiving") if P.PATTERNS[k].get("animated")) >= 8)
 check("fast holiday themes are in Animated-fast too", {"reindeer_dash", "turkey_trot"} <= set(by(P.FAST)))

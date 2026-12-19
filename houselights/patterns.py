@@ -194,6 +194,14 @@ def _candy_cane(n, t, p):
     return [(255, 0, 0) if math.floor((i - t * speed) / width) % 2 == 0 else WHITE for i in range(n)]
 
 
+def _slow_pattern(n, t, p):
+    """A fixed pattern of colors, one per light (e.g. 3 white, 1 red, 3 white, 1 green), repeated along
+    the run and stepping forward `speed` lights per second, one whole light at a time."""
+    pal = _colors(p["pattern"])
+    shift = math.floor(t * p["speed"])
+    return [pal[(i - shift) % len(pal)] for i in range(n)]
+
+
 def _twinkle_tree(n, t, p):
     """Evergreen base with red, gold and white ornaments twinkling on and off."""
     green, orn = (0, 110, 20), [(255, 0, 0), GOLD, WHITE]
@@ -540,7 +548,8 @@ FIREWORK = "#ffc850,#ff3030,#30ff60,#ff40ff,#40a0ff,#ffffff"
 # Quick Settings' category pull-down, in this order. A theme can be in several; its first
 # category groups it in the theme lists.
 FAST = "Animated-fast"        # the show-off group: fast movement, any occasion
-CATEGORIES = [FAST, "Christmas", "Thanksgiving", "USA", "Celebration", "More US holidays", "Halloween",
+SLOW = "Animated-slow"        # calm pattern steps: about one light per second
+CATEGORIES = [FAST, SLOW, "Christmas", "Thanksgiving", "USA", "Celebration", "More US holidays", "Halloween",
               "School spirit", "Diwali", "Hindu festivals", "India", "Everyday"]
 
 
@@ -803,6 +812,24 @@ PATTERNS = {
                          "#ff0000,#00b020,#ff0000", "Dynamic. Red and green bands chasing along the roofline."),
     "north_pole": A("North Pole ice", ["Christmas"], _twinkle, TW(_hx((0, 90, 200), (0, 140, 220)), _hx(WHITE), 0.3, 1.0, 0.55),
                     "#005ac8,#ffffff,#008cdc", "Dynamic. Icy blues with white shimmering across them."),
+    "slow_red_green": A("Slow red & green", ["Christmas", SLOW], _slow_pattern,
+             {"pattern": ("colors", "#ffffff,#ffffff,#ffffff,#ff0000,#ffffff,#ffffff,#ffffff,#00b020"), "speed": ("float", 1.0)},
+             "#ffffff,#ff0000,#ffffff,#00b020", "Dynamic. 3 white, 1 red, 3 white, 1 green, repeating and stepping forward one light per second."),
+    "slow_red": A("Slow red", ["Christmas", SLOW], _slow_pattern,
+             {"pattern": ("colors", "#ffffff,#ffffff,#ffffff,#ff0000"), "speed": ("float", 1.0)},
+             "#ffffff,#ff0000", "Dynamic. 3 white lights then 1 red, stepping forward one light per second."),
+    "slow_green": A("Slow green", ["Christmas", SLOW], _slow_pattern,
+             {"pattern": ("colors", "#ffffff,#ffffff,#ffffff,#00b020"), "speed": ("float", 1.0)},
+             "#ffffff,#00b020", "Dynamic. 3 white lights then 1 green, stepping forward one light per second."),
+    "slow_candy": A("Slow candy cane", ["Christmas", SLOW], _slow_pattern,
+             {"pattern": ("colors", "#ff0000,#ff0000,#ffffff,#ffffff"), "speed": ("float", 1.0)},
+             "#ff0000,#ffffff", "Dynamic. 2 red, 2 white, repeating and stepping forward one light per second."),
+    "slow_tricolor": A("Slow red, white & green", ["Christmas", SLOW], _slow_pattern,
+             {"pattern": ("colors", "#ff0000,#ffffff,#00b020,#ffffff"), "speed": ("float", 1.0)},
+             "#ff0000,#ffffff,#00b020", "Dynamic. Red, white, green, white, one light each, stepping forward one light per second."),
+    "slow_gold": A("Slow gold", ["Christmas", SLOW], _slow_pattern,
+             {"pattern": ("colors", "#ffc850,#ffc850,#ffc850,#ff0000,#ffc850,#ffc850,#ffc850,#00b020"), "speed": ("float", 1.0)},
+             "#ffc850,#ff0000,#00b020", "Dynamic. Warm gold lights with a red and a green one, stepping forward one light per second."),
 
     # --- Halloween ---
     "pumpkin_patch": S("Pumpkin patch", ["Halloween"], _hx((255, 90, 0), (255, 90, 0), (120, 0, 200))),

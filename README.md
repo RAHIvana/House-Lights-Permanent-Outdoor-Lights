@@ -18,13 +18,13 @@ schedules to work; any phone or computer on that network can open the dashboard.
 
 ## A theme for every holiday and every night
 
-**106 built-in themes** for every occasion: Christmas, Thanksgiving, Halloween, the 4th of July,
+**112 built-in themes** for every occasion: Christmas, Thanksgiving, Halloween, the 4th of July,
 Diwali and the other Hindu festivals, birthdays, school spirit, everyday looks and more.
-**82 are animated light by light**: every light gets its own color, 15 times a second, so a
+**88 are animated light by light**: every light gets its own color, 15 times a second, so a
 comet can race the whole roofline, snow can streak past the windows and fireworks can go off
 over the garage. Pick one in two taps, or schedule it from sunset to bedtime.
 
-> ### [**See all 106 themes, moving →**](docs/themes.md)
+> ### [**See all 112 themes, moving →**](docs/themes.md)
 > Every theme drawn as a strip of lights, animated, by holiday. Pictures are made by the same
 > code that plays them on your house.
 
@@ -37,8 +37,9 @@ one does (Quick Settings, schedules) and can be exported as a file to share. [Ho
 
 **In season now:**
 
-- **Christmas** (19 themes): reindeer dash, blizzard, northern lights, peppermint twist,
-  jingle beat.
+- **Christmas** (25 themes): reindeer dash, blizzard, northern lights, peppermint twist,
+  jingle beat, and six slow ones (3 white, 1 red, 3 white, 1 green and more) that step one
+  light a second.
 - **Thanksgiving** (12 themes): leaf storms, harvest fireworks, a turkey trot, a cozy
   fireplace.
 - **Animated-fast** (28 themes): for the nights you want to stand out. Racing comets, marquee
@@ -60,7 +61,7 @@ tested only with a simulator); see
 
 ## What's in it
 
-- 106 built-in themes: **Animated-fast**, Christmas, Thanksgiving, USA, celebrations and
+- 112 built-in themes: **Animated-fast**, Christmas, Thanksgiving, USA, celebrations and
   birthdays, other US holidays, Halloween, school spirit, Diwali and Hindu festivals, India,
   everyday looks. [See them all.](docs/themes.md)
 - Quick Settings with theme tiles, **Your house** (one row per run, drawn to scale), a panel
@@ -523,6 +524,11 @@ share House Lights for any noncommercial purpose: at home for your own house, fo
 study, and by schools, charities and government bodies. Anything else, such as using it in a
 business or for paying customers, needs the author's permission: open an issue to ask. This is
 a source-available license, not an open-source one.
+
+**Use at your own risk.** House Lights sends commands directly to your lights and their
+controllers. It comes "as is", without any warranty, and the author is not responsible for any
+damage to your lights, controllers, home network or property, or for any other loss from using
+it (see "No Liability" in [LICENSE](LICENSE)).
 
 The logo is adapted from the Tabler Icons "bulb" (MIT), see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). This project is not affiliated with or

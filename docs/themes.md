@@ -1,6 +1,6 @@
 # House Lights themes
 
-**106 built-in themes** for every occasion, 82 of them animated light by light, and
+**112 built-in themes** for every occasion, 88 of them animated light by light, and
 you can change any of them or make your own. Every picture on this page is drawn by the same
 code that plays the theme on your house: 48 lights, one bar per light.
 
@@ -15,11 +15,11 @@ sequences, with colors from a palette, one color or a photo. Yours work everywhe
 theme does (Quick Settings, schedules) and can be exported as a file to share.
 [How it works.](../README.md#themes)
 
-**In season now:** **[Christmas](#christmas)** (19 themes), **[Thanksgiving](#thanksgiving)**
+**In season now:** **[Christmas](#christmas)** (25 themes), **[Thanksgiving](#thanksgiving)**
 (12), and **[Animated-fast](#animated-fast)** (28): fast, showy motion for any
 night. Most fast themes are in their holiday's group too.
 
-Jump to: [Animated-fast](#animated-fast) · [Christmas](#christmas) · [Thanksgiving](#thanksgiving) · [USA](#usa) · [Celebration](#celebration) · [More US holidays](#more-us-holidays) · [Halloween](#halloween) · [School spirit](#school-spirit) · [Diwali](#diwali) · [Hindu festivals](#hindu-festivals) · [India](#india) · [Everyday](#everyday)
+Jump to: [Animated-fast](#animated-fast) · [Animated-slow](#animated-slow) · [Christmas](#christmas) · [Thanksgiving](#thanksgiving) · [USA](#usa) · [Celebration](#celebration) · [More US holidays](#more-us-holidays) · [Halloween](#halloween) · [School spirit](#school-spirit) · [Diwali](#diwali) · [Hindu festivals](#hindu-festivals) · [India](#india) · [Everyday](#everyday)
 
 Good to know:
 
@@ -68,9 +68,22 @@ Fast movement for any night: racing comets, marquee bulbs, color wipes, dance be
 | **Star-spangled wipe**<br>animated-fast | <img src="themes/star_spangled_wipe.png" width="436" height="28" alt="Star-spangled wipe"> | Red, white and blue take turns sweeping across the house behind a bright edge, back and forth, once a second. |
 | **New Year's sparkle**<br>animated-fast | <img src="themes/new_year.png" width="436" height="28" alt="New Year's sparkle"> | Gold, white and silver firework sparkles bursting all over the house. |
 
+## Animated-slow
+
+6 themes.
+
+| Theme | On 48 lights | What you see |
+|---|---|---|
+| **Slow red & green**<br>animated | <img src="themes/slow_red_green.png" width="436" height="28" alt="Slow red & green"> | 3 white, 1 red, 3 white, 1 green, repeating and stepping forward one light per second. |
+| **Slow red**<br>animated | <img src="themes/slow_red.png" width="436" height="28" alt="Slow red"> | 3 white lights then 1 red, stepping forward one light per second. |
+| **Slow green**<br>animated | <img src="themes/slow_green.png" width="436" height="28" alt="Slow green"> | 3 white lights then 1 green, stepping forward one light per second. |
+| **Slow candy cane**<br>animated | <img src="themes/slow_candy.png" width="436" height="28" alt="Slow candy cane"> | 2 red, 2 white, repeating and stepping forward one light per second. |
+| **Slow red, white & green**<br>animated | <img src="themes/slow_tricolor.png" width="436" height="28" alt="Slow red, white & green"> | Red, white, green, white, one light each, stepping forward one light per second. |
+| **Slow gold**<br>animated | <img src="themes/slow_gold.png" width="436" height="28" alt="Slow gold"> | Warm gold lights with a red and a green one, stepping forward one light per second. |
+
 ## Christmas
 
-19 themes.
+25 themes.
 
 | Theme | On 48 lights | What you see |
 |---|---|---|
@@ -92,6 +105,12 @@ Fast movement for any night: racing comets, marquee bulbs, color wipes, dance be
 | **Santa's sleigh**<br>animated-fast | <img src="themes/santa_sleigh.png" width="436" height="28" alt="Santa's sleigh"> | A bright golden streak racing across the house with a long sparkling trail, over a dark night sky. |
 | **Red & green chase**<br>animated | <img src="themes/red_green_chase.png" width="436" height="28" alt="Red & green chase"> | Red and green bands chasing along the roofline. |
 | **North Pole ice**<br>animated | <img src="themes/north_pole.png" width="436" height="28" alt="North Pole ice"> | Icy blues with white shimmering across them. |
+| **Slow red & green**<br>animated | <img src="themes/slow_red_green.png" width="436" height="28" alt="Slow red & green"> | 3 white, 1 red, 3 white, 1 green, repeating and stepping forward one light per second. |
+| **Slow red**<br>animated | <img src="themes/slow_red.png" width="436" height="28" alt="Slow red"> | 3 white lights then 1 red, stepping forward one light per second. |
+| **Slow green**<br>animated | <img src="themes/slow_green.png" width="436" height="28" alt="Slow green"> | 3 white lights then 1 green, stepping forward one light per second. |
+| **Slow candy cane**<br>animated | <img src="themes/slow_candy.png" width="436" height="28" alt="Slow candy cane"> | 2 red, 2 white, repeating and stepping forward one light per second. |
+| **Slow red, white & green**<br>animated | <img src="themes/slow_tricolor.png" width="436" height="28" alt="Slow red, white & green"> | Red, white, green, white, one light each, stepping forward one light per second. |
+| **Slow gold**<br>animated | <img src="themes/slow_gold.png" width="436" height="28" alt="Slow gold"> | Warm gold lights with a red and a green one, stepping forward one light per second. |
 | **Cozy fireplace**<br>animated | <img src="themes/cozy_fireplace.png" width="436" height="28" alt="Cozy fireplace"> | A slow fireplace glow: flames flickering from deep red to orange and yellow. |
 
 ## Thanksgiving
